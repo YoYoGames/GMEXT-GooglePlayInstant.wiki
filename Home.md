@@ -34,9 +34,13 @@ Checks if application loaded as instant experience.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -60,9 +64,13 @@ Save byte array in cookies to be able get access to this data in installable app
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -86,9 +94,13 @@ Gets the maximum size in bytes of the cookie data an instant app can store on th
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -112,9 +124,13 @@ Load byte array from cookies that were saved in instant application.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -128,7 +144,7 @@ Load byte array from cookies that were saved in instant application.
 
 Fetches data from the current instant app. This function needs to be called prior to [googleplayinstant_read_instant_app_data](home#googleplayinstant_read_instant_app_data).
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -140,6 +156,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -148,13 +168,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"googleplayinstant_get_instant_app_data"`|
-|success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|If the operation of successful or not.|
-|exception|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"googleplayinstant_get_instant_app_data"`|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|If the operation of successful or not.|
+|exception|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)||
 
 <br>
 
@@ -169,7 +189,7 @@ This function operates asynchronously, which means that it does not immediately 
 This function will read app data into a buffer. You need to call [googleplayinstant_get_instant_app_data](home#googleplayinstant_get_instant_app_data) and wait for its async event to trigger before calling this function.
 The return value is the amount of bytes read from the app data (-1 will represent the end of the stream and 0 will represent an error while reading).
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  The function will not resize the input buffer when reading from the file stream. You will need to make sure the length argument is valid in regards to the offset and the buffer size.
 
@@ -183,15 +203,19 @@ The return value is the amount of bytes read from the app data (-1 will represen
 
 |Argument|Type|Description|
 |----|----|----|
-|offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset to be used when writting to the buffer|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read from the cached app data|
-|buffer_address|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The return of [buffer_get_address](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/buffer_get_address.htm) for a Id.Buffer|
+|offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset to be used when writting to the buffer|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read from the cached app data|
+|buffer_address|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The return of [buffer_get_address](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/buffer_get_address.htm) for a Id.Buffer|
+
+<br>
+
+ <br>
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -205,7 +229,7 @@ The return value is the amount of bytes read from the app data (-1 will represen
 
 Shows a dialog that allows the user to install the current instant app.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -217,6 +241,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -225,11 +253,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"googleplayinstant_show_install_prompt"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"googleplayinstant_show_install_prompt"`|
 
 <br>
 
